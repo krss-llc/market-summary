@@ -1,23 +1,23 @@
 {
   "SPY": {
-    "price": 716.7,
-    "ma200": 733.16
+    "price": 728.32,
+    "ma200": 733.34
   },
   "QQQ": {
-    "price": 633.93,
-    "ma100": 708.46
+    "price": 650.99,
+    "ma100": 707.86
   },
   "ARKK": {
-    "three_month_change_percent": -20.37
+    "three_month_change_percent": -18.78
   },
   "VIX": {
-    "level": 26.8
+    "level": 23.81
   },
   "TNX": {
-    "yield": 4.94
+    "yield": 4.92
   },
   "OVX": {
-    "level": 48.04,
+    "level": 45.86,
     "regime": "low"
   },
   "mortgage": {
@@ -25,9 +25,9 @@
     "condition": "Unfavorable"
   },
   "income_spread": {
-    "sp_div_yield": 1.04,
-    "ten_year_yield": 4.85,
-    "spread": -3.81,
+    "sp_div_yield": 1.03,
+    "ten_year_yield": 4.94,
+    "spread": -3.91,
     "regime": "Bond Yield Advantage"
   }
 }

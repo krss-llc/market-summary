@@ -4,8 +4,8 @@
 ![Market Regime](https://img.shields.io/badge/Market%20Regime-Downturn-red)
 
 **🔴 Downturn Risk**  
-**Score:** Downturn 3/3 | Recovery 0/3  
-**Last Updated:** 2026-11-27
+**Score:** Downturn 2/3 | Recovery 0/3  
+**Last Updated:** 2026-11-30
 
 ---
 
@@ -23,14 +23,15 @@ Seek out the information you need for your future self!
 
 ## AI Risk Commentary
 
-- SPY price (716.7) sits 2.2% below its 200-day moving average (733.16); QQQ price (633.93) sits 10.5% below its 100-day moving average (708.46), indicating QQQ has deviated more from its shorter-term trend anchor than SPY from its longer-term anchor
-- ARKK three-month change of -20.37% aligns directionally with QQQ's larger deviation from its 100-day MA, reflecting correlated drawdown in growth/innovation segments over the same quarterly window
-- VIX at 26.8 implies an annualized 30-day expected volatility of ~26.8% for S&P 500 options, numerically consistent with index prices trading below trend averages
-- TNX yield at 4.94% establishes the annualized risk-free discount baseline; mortgage rate at 7.21% (condition: Unfavorable) represents a 227 basis point spread over TNX, reflecting credit and prepayment risk premiums in residential lending
-- OVX at 48.04 with regime "low" indicates oil-implied volatility remains below historical percentiles despite elevated equity volatility (VIX 26.8), showing commodity and equity fear gauges are not mechanically coupled
-- Income spread: S&P 500 dividend yield (1.04%) minus 10-year yield (4.85%) equals -3.81%; the negative spread mathematically favors bonds over equities for current income, as the annualized Treasury coupon exceeds the equity yield by 3.81 percentage points
-
-**Synthesis:** The data shows equity prices (SPY, QQQ, ARKK) trading below trend averages over 100-200 day and 3-month horizons, while the annualized 10-year yield (4.85%) exceeds the S&P 500 dividend yield (1.04%) by 3.81%, creating a mechanical income advantage for bonds. Mortgage rates (7.21%) carry a 227bp spread to the 10-year baseline. VIX (26.8) quantifies elevated equity uncertainty versus OVX (48.04, regime low) showing contained oil volatility. Raw data available in /data.
+- **SPY vs MA200:** 728.32 − 733.34 = −5.02 points; SPY is 0.68% below its 200-day moving average.
+- **QQQ vs MA100:** 650.99 − 707.86 = −56.87 points; QQQ is 8.03% below its 100-day moving average.
+- **ARKK 3-month change:** −18.78%; this is a price-change measure, distinct from annualized yield baselines.
+- **VIX / OVX:** VIX = 23.81; OVX = 45.86; OVX − VIX = 22.05 points. OVX is labeled “low” in the provided regime field.
+- **TNX / 10Y yield:** TNX = 4.92%; ten-year yield = 4.94%; difference = 0.02 percentage points.
+- **Mortgage rate and condition:** mortgage rate = 7.21%, condition = “Unfavorable.” The mortgage rate is 2.27 percentage points above the 10Y yield and 2.29 points above TNX.
+- **Income spread (SP dividend yield vs 10Y):** SP dividend yield = 1.03%; 10Y yield = 4.94%; spread = 1.03 − 4.94 = −3.91 percentage points. Regime = “Bond Yield Advantage.” The income spread favors bonds on a yield basis: the 10Y yield exceeds the SP dividend yield by 3.91 percentage points.
+- **Price/volatility vs yield baselines:** SPY, QQQ, ARKK, VIX, and OVX are price or volatility measures; TNX, mortgage rate, and the dividend/10Y spread are annualized rate/yield measures.
+- **Synthesis:** Equity price measures are below their stated moving averages, while VIX is 23.81 and OVX is 45.86. The 10Y yield at 4.94% exceeds the SP dividend yield at 1.03% by 3.91 percentage points, so the income spread favors bonds. Mortgage rate is 7.21% with condition “Unfavorable.” Raw data is available in /data.
 
 ---
 
