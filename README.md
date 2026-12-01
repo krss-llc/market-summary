@@ -1,11 +1,11 @@
 
 # Market Risk Monitor
 
-![Market Regime](https://img.shields.io/badge/Market%20Regime-Downturn-red)
+![Market Regime](https://img.shields.io/badge/Market%20Regime-Mixed-yellow)
 
-**🔴 Downturn Risk**  
-**Score:** Downturn 2/3 | Recovery 0/3  
-**Last Updated:** 2026-11-30
+**🟡 Mixed Signals**  
+**Score:** Downturn 1/3 | Recovery 0/3  
+**Last Updated:** 2026-12-01
 
 ---
 
@@ -23,15 +23,30 @@ Seek out the information you need for your future self!
 
 ## AI Risk Commentary
 
-- **SPY vs MA200:** 728.32 − 733.34 = −5.02 points; SPY is 0.68% below its 200-day moving average.
-- **QQQ vs MA100:** 650.99 − 707.86 = −56.87 points; QQQ is 8.03% below its 100-day moving average.
-- **ARKK 3-month change:** −18.78%; this is a price-change measure, distinct from annualized yield baselines.
-- **VIX / OVX:** VIX = 23.81; OVX = 45.86; OVX − VIX = 22.05 points. OVX is labeled “low” in the provided regime field.
-- **TNX / 10Y yield:** TNX = 4.92%; ten-year yield = 4.94%; difference = 0.02 percentage points.
-- **Mortgage rate and condition:** mortgage rate = 7.21%, condition = “Unfavorable.” The mortgage rate is 2.27 percentage points above the 10Y yield and 2.29 points above TNX.
-- **Income spread (SP dividend yield vs 10Y):** SP dividend yield = 1.03%; 10Y yield = 4.94%; spread = 1.03 − 4.94 = −3.91 percentage points. Regime = “Bond Yield Advantage.” The income spread favors bonds on a yield basis: the 10Y yield exceeds the SP dividend yield by 3.91 percentage points.
-- **Price/volatility vs yield baselines:** SPY, QQQ, ARKK, VIX, and OVX are price or volatility measures; TNX, mortgage rate, and the dividend/10Y spread are annualized rate/yield measures.
-- **Synthesis:** Equity price measures are below their stated moving averages, while VIX is 23.81 and OVX is 45.86. The 10Y yield at 4.94% exceeds the SP dividend yield at 1.03% by 3.91 percentage points, so the income spread favors bonds. Mortgage rate is 7.21% with condition “Unfavorable.” Raw data is available in /data.
+**Factual Breakdown of Signal Interactions**
+
+- SPY price (732.92) sits 0.09% below its 200-day moving average (733.6). QQQ price (658.15) sits 7.0% below its 100-day moving average (707.21). The QQQ deviation from its 100-day MA is substantially larger in magnitude than the SPY deviation from its 200-day MA.
+- ARKK recorded a three-month price change of -13.97%.
+- VIX level is 21.96; OVX level is 43.45 with regime coded "low."
+- TNX (10-year Treasury yield) is 5.05.
+- Mortgage rate is 7.21 with condition coded "Unfavorable." The mortgage rate exceeds the TNX yield by 2.16 percentage points; the "Unfavorable" condition is a discrete assessment of that rate level.
+- Income spread: SP dividend yield is 1.03; 10-year yield is 4.93; spread is -3.9 percentage points; regime is coded "Bond Yield Advantage."
+
+**Interaction Notes**
+
+- The income spread of -3.9 percentage points means the equity dividend yield is below the 10-year Treasury yield; the absolute difference assigns a bond yield advantage.
+- The negative income spread implies equity cash yield is 3.9 points below the annualized Treasury yield, altering cross-asset income comparisons.
+- TNX at 5.05 and mortgage rate at 7.21 place borrowing costs above the risk-free rate; the mortgage condition "Unfavorable" reflects the rate outcome.
+- Elevated VIX (21.96) coexists with an OVX regime coded "low," producing a cross-index volatility discrepancy.
+- QQQ's 7.0% deviation below its 100-day MA versus SPY's 0.09% deviation below its 200-day MA indicates differing price-trend technical readings across equity indices.
+
+**Objective Synthesis**
+
+The current math indicates a negative equity income spread against Treasuries, a bond yield advantage, high TNX, an unfavorable mortgage condition, and mixed-equity price positioning relative to moving averages. The VIX reading is elevated while OVX is coded low; ARKK shows a three-month decline. The raw data is available in /data.
+
+**Explicit Determination**
+
+The income spread favors bonds. The equity dividend yield (1.03%) minus the 10-year yield (4.93%) equals -3.9 percentage points, and the regime is coded "Bond Yield Advantage."
 
 ---
 
