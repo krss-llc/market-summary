@@ -1,11 +1,11 @@
 
 # Market Risk Monitor
 
-![Market Regime](https://img.shields.io/badge/Market%20Regime-Mixed-yellow)
+![Market Regime](https://img.shields.io/badge/Market%20Regime-Recovery-green)
 
-**🟡 Mixed Signals**  
-**Score:** Downturn 1/3 | Recovery 0/3  
-**Last Updated:** 2026-12-01
+**🟢 Recovery**  
+**Score:** Downturn 0/3 | Recovery 2/3  
+**Last Updated:** 2026-12-02
 
 ---
 
@@ -23,30 +23,17 @@ Seek out the information you need for your future self!
 
 ## AI Risk Commentary
 
-**Factual Breakdown of Signal Interactions**
+- SPY price (739.05) is 5.16 points above its 200-day moving average (733.89), approximately 0.70% higher.
+- QQQ price (670.01) is 36.64 points below its 100-day moving average (706.65), approximately 5.18% lower.
+- ARKK three-month change is -11.49%, a negative realized price return over the prior quarter.
+- VIX level is 19.26, a short-term implied volatility measure for equity index options.
+- TNX yield is 5.08; the 10-year Treasury yield used in the income spread is 5.06. Both are annualized yield baselines, distinct from short-term price volatility.
+- Mortgage rate is 7.21 with condition Unfavorable; the rate is 2.13 percentage points above the TNX yield of 5.08.
+- OVX level is 43.73 with regime low; it exceeds the VIX level of 19.26 by 24.47 points.
+- Income spread: S&P 500 dividend yield (1.03) minus 10-year Treasury yield (5.06) equals -4.03 percentage points. Because the Treasury yield exceeds the equity dividend yield, the income spread favors bonds.
 
-- SPY price (732.92) sits 0.09% below its 200-day moving average (733.6). QQQ price (658.15) sits 7.0% below its 100-day moving average (707.21). The QQQ deviation from its 100-day MA is substantially larger in magnitude than the SPY deviation from its 200-day MA.
-- ARKK recorded a three-month price change of -13.97%.
-- VIX level is 21.96; OVX level is 43.45 with regime coded "low."
-- TNX (10-year Treasury yield) is 5.05.
-- Mortgage rate is 7.21 with condition coded "Unfavorable." The mortgage rate exceeds the TNX yield by 2.16 percentage points; the "Unfavorable" condition is a discrete assessment of that rate level.
-- Income spread: SP dividend yield is 1.03; 10-year yield is 4.93; spread is -3.9 percentage points; regime is coded "Bond Yield Advantage."
-
-**Interaction Notes**
-
-- The income spread of -3.9 percentage points means the equity dividend yield is below the 10-year Treasury yield; the absolute difference assigns a bond yield advantage.
-- The negative income spread implies equity cash yield is 3.9 points below the annualized Treasury yield, altering cross-asset income comparisons.
-- TNX at 5.05 and mortgage rate at 7.21 place borrowing costs above the risk-free rate; the mortgage condition "Unfavorable" reflects the rate outcome.
-- Elevated VIX (21.96) coexists with an OVX regime coded "low," producing a cross-index volatility discrepancy.
-- QQQ's 7.0% deviation below its 100-day MA versus SPY's 0.09% deviation below its 200-day MA indicates differing price-trend technical readings across equity indices.
-
-**Objective Synthesis**
-
-The current math indicates a negative equity income spread against Treasuries, a bond yield advantage, high TNX, an unfavorable mortgage condition, and mixed-equity price positioning relative to moving averages. The VIX reading is elevated while OVX is coded low; ARKK shows a three-month decline. The raw data is available in /data.
-
-**Explicit Determination**
-
-The income spread favors bonds. The equity dividend yield (1.03%) minus the 10-year yield (4.93%) equals -3.9 percentage points, and the regime is coded "Bond Yield Advantage."
+Synthesis:
+SPY trades above its 200-day moving average while QQQ trades below its 100-day moving average, showing different price positions relative to separate lookback windows. ARKK recorded a -11.49% three-month price change. The VIX at 19.26 measures short-term implied volatility, whereas TNX at 5.08 and the 10-year yield at 5.06 are annualized yield baselines. The mortgage rate of 7.21 is 2.13 percentage points above the TNX yield and carries an Unfavorable condition. OVX at 43.73 is 24.47 points above VIX. The income spread of -4.03 percentage points results from a 1.03% equity dividend yield versus a 5.06% Treasury yield, and it favors bonds because the bond yield is higher. Raw data is available in /data.
 
 ---
 
