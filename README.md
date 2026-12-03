@@ -5,7 +5,7 @@
 
 **🟢 Recovery**  
 **Score:** Downturn 0/3 | Recovery 2/3  
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-03
 
 ---
 
@@ -23,17 +23,15 @@ Seek out the information you need for your future self!
 
 ## AI Risk Commentary
 
-- SPY price (739.05) is 5.16 points above its 200-day moving average (733.89), approximately 0.70% higher.
-- QQQ price (670.01) is 36.64 points below its 100-day moving average (706.65), approximately 5.18% lower.
-- ARKK three-month change is -11.49%, a negative realized price return over the prior quarter.
-- VIX level is 19.26, a short-term implied volatility measure for equity index options.
-- TNX yield is 5.08; the 10-year Treasury yield used in the income spread is 5.06. Both are annualized yield baselines, distinct from short-term price volatility.
-- Mortgage rate is 7.21 with condition Unfavorable; the rate is 2.13 percentage points above the TNX yield of 5.08.
-- OVX level is 43.73 with regime low; it exceeds the VIX level of 19.26 by 24.47 points.
-- Income spread: S&P 500 dividend yield (1.03) minus 10-year Treasury yield (5.06) equals -4.03 percentage points. Because the Treasury yield exceeds the equity dividend yield, the income spread favors bonds.
+- SPY price (738.86) exceeds its 200-day moving average (734.17) by 4.69 points (+0.64%), while QQQ price (666.26) sits 39.94 points (-5.66%) below its 100-day moving average (706.20), indicating divergent trend alignment between broad large-cap and tech-heavy indices.
+- ARKK three-month return of -14.17% reflects sustained negative momentum in innovation-focused equities over the quarterly horizon.
+- VIX at 18.38 implies an annualized expected S&P 500 volatility of approximately 18.38% derived from 30-day option premiums.
+- TNX yield at 5.08% establishes the current risk-free annualized discount rate baseline for 10-year maturities.
+- OVX at 42.87 with regime classified as "low" indicates crude oil implied volatility is below its historical median range.
+- Mortgage rate: null, condition: Unknown.
+- Income spread: S&P 500 dividend yield (1.03%) minus 10-year Treasury yield (5.07%) equals -4.04%, regime "Bond Yield Advantage." The negative spread mathematically favors bonds over equities on a current yield basis, as the annualized Treasury coupon exceeds the equity income yield by 404 basis points.
 
-Synthesis:
-SPY trades above its 200-day moving average while QQQ trades below its 100-day moving average, showing different price positions relative to separate lookback windows. ARKK recorded a -11.49% three-month price change. The VIX at 19.26 measures short-term implied volatility, whereas TNX at 5.08 and the 10-year yield at 5.06 are annualized yield baselines. The mortgage rate of 7.21 is 2.13 percentage points above the TNX yield and carries an Unfavorable condition. OVX at 43.73 is 24.47 points above VIX. The income spread of -4.03 percentage points results from a 1.03% equity dividend yield versus a 5.06% Treasury yield, and it favors bonds because the bond yield is higher. Raw data is available in /data.
+The data shows a mechanical divergence: SPY trades above its long-term trend filter while QQQ trades below its medium-term filter. The 10-year yield at 5.08% exceeds the S&P 500 dividend yield by 4.04 percentage points, creating a positive carry differential for fixed income relative to equity income. VIX at 18.38 prices near-average near-term equity volatility. ARKK's -14.17% quarterly return quantifies the magnitude of underperformance in high-duration growth equities relative to the broader index. Mortgage data is unavailable. Raw data available in /data.
 
 ---
 
